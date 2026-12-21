@@ -1,4 +1,4 @@
-# Smart Home
+# Auralix Smart Home
 
 Panel de domótica con ESP32 y Raspberry Pi: plano interactivo, presupuesto por ambiente, conexiones y demo de la app.
 
